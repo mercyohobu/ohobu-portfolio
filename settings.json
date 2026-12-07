@@ -1,0 +1,31 @@
+{
+  "siteTitle": "Mercy Okache · Portfolio",
+  "logoText": "Mercy",
+  "colors": {
+    "primary": "#4a1a94",
+    "deep": "#21094a",
+    "accent": "#8b5cf6",
+    "glow": "#c4b5fd",
+    "darkBackground": "#0f0820",
+    "lightBackground": "#f4eefe"
+  },
+  "defaultMode": "dark",
+  "media": {
+    "heroVideo": "assets/mercy.mp4",
+    "heroPoster": "assets/mercy.jpg"
+  },
+  "cv": {
+    "file": "assets/cv/Okache-Mercy-CV.pdf",
+    "label": "Download my CV",
+    "showInNav": true
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "projects": "Projects",
+    "process": "Work process",
+    "testimonials": "Testimonials",
+    "contact": "Contact"
+  },
+  "footer": "© 2026 Mercy Okache"
+}

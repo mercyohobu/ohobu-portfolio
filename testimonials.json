@@ -1,0 +1,32 @@
+{
+  "title": "What clients and results say",
+  "intro": "My public Upwork rating, plus the numbers my redesigns moved for the teams I've worked with.",
+  "rating": {
+    "heading": "Rated 4.5 out of 5 on Upwork",
+    "stars": 4.5,
+    "job": "UI/UX Design Review · Oct 8 to Nov 7, 2024",
+    "quote": "“When it comes to design I always judge a book by its cover, because I'm obsessed with good design.” That's how I pitch myself on Upwork, and how clients find me working.",
+    "buttonText": "Hire me on Upwork →",
+    "buttonLink": "https://www.upwork.com/freelancers/~014a0eb06aca5ea103"
+  },
+  "quotes": [],
+  "emptyNote": "Client quotes from my Upwork reviews will appear here. The written feedback isn't public on my profile yet.",
+  "results": [
+    {
+      "figure": "+40%",
+      "label": "conversion lift on my best redesign"
+    },
+    {
+      "figure": "+20%",
+      "label": "website traffic at Azurestech"
+    },
+    {
+      "figure": "+10%",
+      "label": "print sales after a site redesign"
+    },
+    {
+      "figure": "4,808",
+      "label": "Behance project views · 309 appreciations"
+    }
+  ]
+}

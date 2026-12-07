@@ -1,0 +1,42 @@
+{
+  "title": "Got a product in mind? Let's build it.",
+  "intro": "Based in Abuja, Nigeria, working with teams worldwide. Tell me what you're building and I'll reply within a day.",
+  "email": "mercyunique3@gmail.com",
+  "formButton": "Send it my way ✦",
+  "contactEmojis": [
+    "💌",
+    "🤝"
+  ],
+  "socials": [
+    {
+      "name": "Behance",
+      "icon": "behance",
+      "url": "https://www.behance.net/mercyohobu1"
+    },
+    {
+      "name": "Upwork",
+      "icon": "upwork",
+      "url": "https://www.upwork.com/freelancers/~014a0eb06aca5ea103"
+    },
+    {
+      "name": "LinkedIn",
+      "icon": "linkedin",
+      "url": "https://www.linkedin.com/in/okachemercy/"
+    },
+    {
+      "name": "X (Twitter)",
+      "icon": "x",
+      "url": "https://twitter.com/kach_x"
+    },
+    {
+      "name": "Facebook",
+      "icon": "facebook",
+      "url": "http://facebook.com/mercy%20okache"
+    },
+    {
+      "name": "Email",
+      "icon": "email",
+      "url": "mailto:mercyunique3@gmail.com"
+    }
+  ]
+}

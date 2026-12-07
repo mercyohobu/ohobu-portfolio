@@ -1,0 +1,74 @@
+{
+  "title": "Design that earns its place on your roadmap",
+  "intro": "Every screen I ship has a job: more sign-ups, more sales, fewer support tickets. Here's how I make that happen.",
+  "items": [
+    {
+      "emoji": "🧭",
+      "title": "Product & UX strategy",
+      "text": "Research, user flows and priorities that line up with your business goals before a single pixel is pushed.",
+      "tags": [
+        "User research",
+        "User flows",
+        "Heuristic review",
+        "Requirements"
+      ],
+      "highlight": true
+    },
+    {
+      "emoji": "📱",
+      "title": "Mobile app design",
+      "text": "iOS and Android interfaces people learn in seconds.",
+      "tags": [
+        "Wireframes",
+        "Hi-fi UI",
+        "Prototypes"
+      ],
+      "highlight": false
+    },
+    {
+      "emoji": "💻",
+      "title": "Websites & landing pages",
+      "text": "Pages built to convert. My food site redesign lifted sales 15%.",
+      "tags": [
+        "Landing pages",
+        "Web apps",
+        "Responsive"
+      ],
+      "highlight": false
+    },
+    {
+      "emoji": "📊",
+      "title": "Dashboards & SaaS",
+      "text": "Dense data made calm, scannable and actionable.",
+      "tags": [
+        "Data viz",
+        "Admin panels",
+        "CRM"
+      ],
+      "highlight": false
+    },
+    {
+      "emoji": "🧩",
+      "title": "Design systems",
+      "text": "Reusable components and guidance that keep teams fast and consistent.",
+      "tags": [
+        "Components",
+        "Tokens",
+        "Accessibility"
+      ],
+      "highlight": false
+    },
+    {
+      "emoji": "🤖",
+      "title": "AI-powered building",
+      "text": "I direct AI tools to ship real websites fast, then refine by eye.",
+      "tags": [
+        "Claude Code",
+        "Figma Make",
+        "UXPilot",
+        "Framer"
+      ],
+      "highlight": true
+    }
+  ]
+}

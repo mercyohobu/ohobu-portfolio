@@ -1,0 +1,108 @@
+{
+  "title": "How I take your idea from napkin to launch",
+  "intro": "The same five-step rhythm I've run with 8+ developers, QA, marketers and founders, remote or in the room.",
+  "steps": [
+    {
+      "emoji": "🔍",
+      "title": "Discover",
+      "text": "Interviews, research and goals. I learn your users and your numbers."
+    },
+    {
+      "emoji": "🗺️",
+      "title": "Define",
+      "text": "User needs, flows and priorities everyone agrees on."
+    },
+    {
+      "emoji": "✏️",
+      "title": "Design",
+      "text": "Wireframes to polished UI on a reusable design system."
+    },
+    {
+      "emoji": "🧪",
+      "title": "Prototype & test",
+      "text": "Clickable prototypes, usability sessions, fast iteration."
+    },
+    {
+      "emoji": "🚀",
+      "title": "Hand off & launch",
+      "text": "Specs, design reviews and QA until it ships pixel-perfect."
+    }
+  ],
+  "numbers": [
+    {
+      "value": 40,
+      "suffix": "%",
+      "label": "lift in conversion at best"
+    },
+    {
+      "value": 20,
+      "suffix": "%",
+      "label": "boost in delivery app engagement"
+    },
+    {
+      "value": 15,
+      "suffix": "%",
+      "label": "more sales after a food site redesign"
+    },
+    {
+      "value": 4,
+      "suffix": "+",
+      "label": "years designing products"
+    }
+  ],
+  "experienceTitle": "Where I've done it",
+  "jobs": [
+    {
+      "role": "Senior UI/UX Designer",
+      "company": "Detercyberlab · Hybrid",
+      "dates": "08/2025 to 08/2026",
+      "summary": "Led a design team alongside 8+ developers across food tech, fintech and AI products; built design systems, ran research and mentored designers. Launched several websites with AI-assisted workflows."
+    },
+    {
+      "role": "UI/UX Designer",
+      "company": "Westpay · Remote",
+      "dates": "11/2024 to 08/2025",
+      "summary": "Redesigned a delivery app and food website (+20% engagement, +15% sales), a financial dashboard and an e-commerce marketplace."
+    },
+    {
+      "role": "Assistant Creative Lead",
+      "company": "Codelabprojects · Abuja",
+      "dates": "07/2024 to 12/2024",
+      "summary": "Led a team of five across UI/UX and print, helped launch a new print department, and redesigned the print site for a 10% sales lift."
+    },
+    {
+      "role": "UI/UX Designer",
+      "company": "Codelabprojects · Abuja",
+      "dates": "03/2024 to 12/2024",
+      "summary": "Delivered custom products for local and international clients and mentored junior designers."
+    },
+    {
+      "role": "UI/UX Designer",
+      "company": "Azurestech · Abuja",
+      "dates": "03/2023 to 03/2024",
+      "summary": "Sole product designer at a young startup: website, inventory tool and SaaS dashboard; built front-end in HTML/CSS for a 20% traffic increase."
+    },
+    {
+      "role": "Lead UI/UX Designer (volunteer)",
+      "company": "United States of Africa Forum · Remote",
+      "dates": "04/2022 to 03/2023",
+      "summary": "Promoted to lead on major projects; designed with product, marketing and engineering teams."
+    }
+  ],
+  "tools": [
+    "Figma",
+    "Framer",
+    "Adobe XD",
+    "FigJam",
+    "Photoshop",
+    "Miro",
+    "Notion",
+    "Claude Code",
+    "Claude Design",
+    "Figma Make",
+    "UXPilot",
+    "ChatGPT",
+    "HTML & CSS",
+    "GoHighLevel"
+  ]
+}
