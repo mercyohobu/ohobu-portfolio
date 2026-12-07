@@ -3,7 +3,7 @@
   "logoText": "Mercy",
   "colors": {
     "primary": "#4a1a94",
-    "deep": "#21094a",
+    "deep": "#0b031f",
     "accent": "#8b5cf6",
     "glow": "#c4b5fd",
     "darkBackground": "#0f0820",
@@ -27,5 +27,5 @@
     "testimonials": "Testimonials",
     "contact": "Contact"
   },
-  "footer": "© 2026 Mercy Okache"
+  "footer": "© 2026 Mercy Okache Ohobu"
 }
