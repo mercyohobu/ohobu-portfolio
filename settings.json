@@ -11,11 +11,11 @@
   },
   "defaultMode": "dark",
   "media": {
-    "heroVideo": "assets/mercy.mp4",
-    "heroPoster": "assets/mercy.jpg"
+    "heroVideo": "mercy.mp4",
+    "heroPoster": "mercy.jpg"
   },
   "cv": {
-    "file": "assets/cv/Okache-Mercy-CV.pdf",
+    "file": "Okache-Mercy-CV.pdf",
     "label": "Download my CV",
     "showInNav": true
   },
