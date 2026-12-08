@@ -19,9 +19,9 @@
   },
   "typography": {
     "bodyFont": "DM Sans",
-    "headingFont": "DM Sans",
-    "bodySize": 18,
-    "headingWeight": "400",
+    "headingFont": "Outfit",
+    "bodySize": 16,
+    "headingWeight": "600",
     "textColorLight": "#252424",
     "textColorDark": "#ffffff",
     "headingColorLight": "#2f2f2f"
