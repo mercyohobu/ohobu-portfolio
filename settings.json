@@ -4,6 +4,11 @@
     "style": "filled",
     "size": "normal"
   },
+  "effects": {
+    "shadowLevel": "soft",
+    "animationSpeed": "normal",
+    "splash": false
+  },
   "nav": {
     "home": "Home",
     "services": "Services",
