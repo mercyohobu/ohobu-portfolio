@@ -100,7 +100,7 @@
       "views": 200,
       "color2": "#1e1b4b",
       "showInHeroAlbum": false,
-      "cover": "",
+      "cover": "/uploads/screenshot-2026-12-08-115938.png",
       "appreciations": 4,
       "title": "Dashboards designs",
       "type": "SaaS dashboards",
@@ -109,55 +109,16 @@
       "category": "Dashboard"
     },
     {
-      "color1": "#6b21a8",
-      "views": 143,
-      "color2": "#422006",
-      "showInHeroAlbum": false,
-      "cover": "",
-      "appreciations": 11,
-      "title": "Maris Real Estate",
-      "type": "Real estate website",
-      "link": "https://www.behance.net/gallery/163550811/MARIS-REAL-ESTATE",
-      "description": "A premium property website where listings, tours and enquiries feel effortless.",
-      "category": "Web"
-    },
-    {
       "color1": "#9333ea",
       "views": 140,
       "color2": "#831843",
       "showInHeroAlbum": false,
-      "cover": "",
+      "cover": "/uploads/screenshot-2026-12-08-120004.png",
       "appreciations": 6,
       "title": "Eventfriendly",
       "type": "Events app",
       "link": "https://www.behance.net/gallery/199463371/Eventfriendly",
       "description": "Discover, book and share events with friends from one friendly feed.",
-      "category": "Mobile"
-    },
-    {
-      "color1": "#7e22ce",
-      "views": 165,
-      "color2": "#78350f",
-      "showInHeroAlbum": false,
-      "cover": "",
-      "appreciations": 5,
-      "title": "Furniture mobile app",
-      "type": "Shopping app",
-      "link": "https://www.behance.net/gallery/201333517/Furniture-mobile-app",
-      "description": "A calm, editorial furniture store where products get room to breathe.",
-      "category": "Mobile"
-    },
-    {
-      "color1": "#5b21b6",
-      "views": 60,
-      "color2": "#155e75",
-      "showInHeroAlbum": false,
-      "cover": "",
-      "appreciations": 6,
-      "title": "Bathroom access",
-      "type": "Accessibility app",
-      "link": "https://www.behance.net/gallery/198586339/Bathroom-access",
-      "description": "Find clean, accessible restrooms nearby, designed for the moments that matter.",
       "category": "Mobile"
     }
   ]
