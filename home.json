@@ -1,32 +1,4 @@
 {
-  "introCaption": "Hey there! 👋",
-  "introTitle": "Mercy's album of work",
-  "introSubtitle": "Product designer and AI-powered builder",
-  "introHint": "Click anywhere to see it all",
-  "availability": "Open for freelance and full-time roles",
-  "showAvailability": true,
-  "typingLines": [
-    "Hey there, welcome home.",
-    "I design products people love.",
-    "I build with AI, by design.",
-    "Let's make something amazing."
-  ],
-  "intro": "I'm Mercy Okache, a senior UI/UX designer with 4+ years of turning messy ideas into products people love using across fintech, food tech, e-commerce, SaaS and AI. My redesigns have lifted conversion by up to 40%.",
-  "primaryButton": {
-    "text": "Explore my work →",
-    "link": "#projects"
-  },
-  "secondaryButton": {
-    "text": "Let's build together",
-    "link": "#contact"
-  },
-  "videoCaption": "Welcome to my corner ✦",
-  "floatingEmojis": [
-    "🎨",
-    "✨",
-    "🚀",
-    "💜"
-  ],
   "marquee": [
     "Product design",
     "Mobile apps",
@@ -34,5 +6,33 @@
     "Dashboards",
     "Design systems",
     "AI building"
-  ]
+  ],
+  "introSubtitle": "Product designer and AI-powered builder",
+  "secondaryButton": {
+    "text": "Let's build together",
+    "link": "#contact"
+  },
+  "typingLines": [
+    "Hey there, welcome home.",
+    "I design products people love.",
+    "I build with AI, by design.",
+    "Let's make something amazing."
+  ],
+  "videoCaption": "Welcome to my corner ✦",
+  "intro": "I'm Mercy Okache, a senior UI/UX designer with 4+ years of turning messy ideas into products people love. My redesigns have lifted conversion by up to 40%.",
+  "introTitle": "Mercy's  work",
+  "floatingEmojis": [
+    "🎨",
+    "✨",
+    "🚀",
+    "💜"
+  ],
+  "introHint": "Click anywhere to see it all",
+  "primaryButton": {
+    "text": "Explore my work →",
+    "link": "#projects"
+  },
+  "showAvailability": true,
+  "introCaption": "Hey there! 👋",
+  "availability": "Open for freelance and full-time roles"
 }
