@@ -1,23 +1,8 @@
 {
-  "siteTitle": "Mercy Okache · Portfolio",
-  "logoText": "Mercy",
-  "colors": {
-    "primary": "#4a1a94",
-    "deep": "#0b031f",
-    "accent": "#8b5cf6",
-    "glow": "#c4b5fd",
-    "darkBackground": "#0f0820",
-    "lightBackground": "#f4eefe"
-  },
-  "defaultMode": "dark",
-  "media": {
-    "heroVideo": "mercy.mp4",
-    "heroPoster": "mercy.jpg"
-  },
-  "cv": {
-    "file": "Okache-Mercy-CV.pdf",
-    "label": "Download my CV",
-    "showInNav": true
+  "buttons": {
+    "shape": "rounded",
+    "style": "filled",
+    "size": "normal"
   },
   "nav": {
     "home": "Home",
@@ -27,5 +12,34 @@
     "testimonials": "Testimonials",
     "contact": "Contact"
   },
+  "defaultMode": "dark",
+  "media": {
+    "heroVideo": "mercy.mp4",
+    "heroPoster": "mercy.jpg"
+  },
+  "typography": {
+    "bodyFont": "DM Sans",
+    "headingFont": "DM Sans",
+    "bodySize": 18,
+    "headingWeight": "400",
+    "textColorLight": "#252424",
+    "textColorDark": "#ffffff",
+    "headingColorLight": "#2f2f2f"
+  },
+  "colors": {
+    "primary": "#4a1a94",
+    "deep": "#0b031f",
+    "accent": "#8b5cf6",
+    "glow": "#c4b5fd",
+    "darkBackground": "#0f0820",
+    "lightBackground": "#f4eefe"
+  },
+  "siteTitle": "Mercy Okache · Portfolio",
+  "cv": {
+    "file": "Okache-Mercy-CV.pdf",
+    "label": "Download my CV",
+    "showInNav": true
+  },
+  "logoText": "Mercy",
   "footer": "© 2026 Mercy Okache Ohobu"
 }
