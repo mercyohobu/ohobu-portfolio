@@ -1,3 +1,20 @@
 {
-  "items": []
+  "items": [
+    {
+      "showInNav": true,
+      "enabled": true,
+      "body": "Donation site",
+      "titleItalic": false,
+      "position": "after-projects",
+      "layout": "album",
+      "buttonLink": "https://www.figma.com/design/Kve2A4DePGYDVYK9B04gBk/Donation-site?node-id=6-1683",
+      "intro": "Some of my few designs directly on figma, this shows my expertize with the tool and the process behind the beauty you have seen.",
+      "background": "page",
+      "navLabel": "Figma file design",
+      "title": "Figma Excerpt",
+      "titleSize": "normal",
+      "image": "/uploads/donation.png",
+      "buttonText": "See figma file"
+    }
+  ]
 }
