@@ -2,7 +2,7 @@
   "items": [
     {
       "showInNav": true,
-      "enabled": true,
+      "enabled": false,
       "body": "Donation site",
       "titleItalic": false,
       "position": "after-projects",
