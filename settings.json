@@ -7,7 +7,10 @@
   "effects": {
     "shadowLevel": "soft",
     "animationSpeed": "normal",
-    "splash": false
+    "splash": false,
+    "showIntroCover": false,
+    "glowCursor": false,
+    "revealStyle": "zoom"
   },
   "nav": {
     "home": "Home",
