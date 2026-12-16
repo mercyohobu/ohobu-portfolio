@@ -27,7 +27,7 @@
   },
   "typography": {
     "textColorLight": "#252424",
-    "headingsItalic": true,
+    "headingsItalic": false,
     "bodySize": 14,
     "headingSize": "normal",
     "textColorDark": "#ffffff",
