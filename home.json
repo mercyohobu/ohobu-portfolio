@@ -1,13 +1,13 @@
 {
   "marquee": [
     "Product design",
+    "Dashboards",
     "Mobile apps",
     "Websites",
-    "Dashboards",
     "Design systems",
     "AI building"
   ],
-  "introSubtitle": "Product designer and AI-powered builder",
+  "introSubtitle": "Product designer and *AI-powered builder*",
   "secondaryButton": {
     "text": "Let's build together",
     "link": "#contact"
