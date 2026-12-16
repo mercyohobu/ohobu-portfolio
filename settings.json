@@ -26,13 +26,15 @@
     "heroPoster": "mercy.jpg"
   },
   "typography": {
+    "textColorLight": "#252424",
+    "headingsItalic": true,
+    "bodySize": 14,
+    "headingSize": "normal",
+    "textColorDark": "#ffffff",
     "bodyFont": "DM Sans",
     "headingFont": "Outfit",
-    "bodySize": 16,
-    "headingWeight": "600",
-    "textColorLight": "#252424",
-    "textColorDark": "#ffffff",
-    "headingColorLight": "#2f2f2f"
+    "headingColorLight": "#2f2f2f",
+    "headingWeight": "600"
   },
   "colors": {
     "primary": "#4a1a94",
