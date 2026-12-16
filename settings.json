@@ -11,7 +11,7 @@
     "splash": false,
     "showIntroCover": false,
     "glowCursor": false,
-    "revealStyle": "zoom"
+    "revealStyle": "flip"
   },
   "nav": {
     "home": "Home",
