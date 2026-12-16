@@ -2,7 +2,8 @@
   "buttons": {
     "shape": "rounded",
     "style": "filled",
-    "size": "normal"
+    "size": "normal",
+    "shadow": true
   },
   "effects": {
     "shadowLevel": "soft",
